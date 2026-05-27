@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admin Teladan Jaya</title>
+  <meta name="robots" content="noindex,nofollow" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body class="admin-body">
+  <main class="admin-shell">
+    <section class="login-panel" id="loginPanel">
+      <div class="brand large"><span class="brand-mark">TJ</span><span>Admin Teladan Jaya</span></div>
+      <p>Masuk untuk mengelola produk, stok, pesanan, dan laporan.</p>
+      <label>Username<input id="loginUser" autocomplete="username" placeholder="admin" /></label>
+      <label>Password<input id="loginPass" type="password" autocomplete="current-password" /></label>
+      <button class="btn primary full" id="loginBtn">Login Admin</button>
+      <p class="small muted">Password disimpan di Spreadsheet melalui Apps Script, bukan di frontend.</p>
+      <p id="loginMsg" class="alert"></p>
+    </section>
+
+    <section class="dashboard hidden" id="dashboard">
+      <header class="dash-header">
+        <div><p class="eyebrow">Dashboard</p><h1>Report & Manajemen Produk</h1></div>
+        <div class="dash-actions"><button class="btn secondary" id="refreshBtn">Refresh</button><button class="btn danger" id="logoutBtn">Logout</button></div>
+      </header>
+
+      <div class="admin-kpis">
+        <div><span>Omzet</span><strong id="kpiRevenue">Rp0</strong></div>
+        <div><span>Pesanan</span><strong id="kpiOrders">0</strong></div>
+        <div><span>Produk Aktif</span><strong id="kpiProducts">0</strong></div>
+        <div><span>Stok Menipis</span><strong id="kpiLowStock">0</strong></div>
+      </div>
+
+      <div class="admin-grid">
+        <section class="panel">
+          <h2>Tambah / Update Produk</h2>
+          <form id="productForm" class="form-grid">
+            <input name="id" placeholder="ID otomatis / isi untuk edit" />
+            <input name="name" placeholder="Nama produk" required />
+            <select name="category" required>
+              <option>Kayu</option><option>Semen</option><option>Besi</option><option>Cat</option><option>Pasir</option><option>Batu</option><option>Pipa</option><option>Keramik</option><option>Triplek</option><option>Baja Ringan</option><option>Alat Bangunan</option>
+            </select>
+            <input name="price" type="number" min="0" placeholder="Harga" required />
+            <input name="stock" type="number" min="0" placeholder="Stok" required />
+            <input name="unit" placeholder="Satuan, contoh: batang, sak" />
+            <input name="image" placeholder="URL gambar produk" />
+            <textarea name="description" placeholder="Deskripsi singkat"></textarea>
+            <select name="status"><option>Active</option><option>Hidden</option></select>
+            <button class="btn primary full" type="submit">Simpan Produk</button>
+          </form>
+          <p id="productMsg" class="alert"></p>
+        </section>
+
+        <section class="panel">
+          <h2>Pesanan Cepat</h2>
+          <div class="table-wrap"><table id="ordersTable"><thead><tr><th>Tanggal</th><th>Pelanggan</th><th>Produk</th><th>Total</th><th>Status</th></tr></thead><tbody></tbody></table></div>
+        </section>
+      </div>
+
+      <section class="panel">
+        <h2>Daftar Produk</h2>
+        <div class="table-wrap"><table id="productsTable"><thead><tr><th>ID</th><th>Produk</th><th>Kategori</th><th>Harga</th><th>Stok</th><th>Status</th><th>Aksi</th></tr></thead><tbody></tbody></table></div>
+      </section>
+    </section>
+  </main>
+  <script src="assets/config.js"></script>
+  <script src="assets/admin.js"></script>
+</body>
+</html>

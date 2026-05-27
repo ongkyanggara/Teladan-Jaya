@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Teladan Jaya | Material Bangunan & Kayu Lampung Selatan</title>
+  <meta name="description" content="Teladan Jaya menyediakan material bangunan dan kayu berkualitas di Jati Agung, Lampung Selatan. Katalog produk, stok, dan pemesanan via WhatsApp." />
+  <meta name="keywords" content="Teladan Jaya, toko bangunan Lampung Selatan, material kayu Jati Agung, semen, besi, pasir, batu, triplek" />
+  <meta property="og:title" content="Teladan Jaya | Material Bangunan & Kayu" />
+  <meta property="og:description" content="Toko material bangunan dan kayu berkualitas di Jati Agung, Lampung Selatan." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#home"><span class="brand-mark">TJ</span><span>Teladan Jaya</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+      <nav id="navMenu">
+        <a href="#produk">Produk</a>
+        <a href="#kayu">Material Kayu</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#kontak">Kontak</a>
+        <a class="admin-link" href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Material Bangunan & Kayu</p>
+          <h1>Solusi kebutuhan proyek dan rumah Anda di Lampung Selatan.</h1>
+          <p class="hero-text">Teladan Jaya menyediakan material bangunan, kayu, semen, besi, cat, pipa, dan kebutuhan konstruksi lain dengan pelayanan cepat dan profesional.</p>
+          <div class="hero-actions">
+            <a class="btn primary" id="waHero" target="_blank" rel="noopener">Pesan via WhatsApp</a>
+            <a class="btn secondary" href="#produk">Lihat Katalog</a>
+          </div>
+          <div class="trust-row">
+            <span>✓ Katalog real-time</span>
+            <span>✓ Order WhatsApp</span>
+            <span>✓ Cocok untuk proyek</span>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="wood-panel"></div>
+          <div class="quick-quote">
+            <h3>Request Penawaran</h3>
+            <p>Untuk pembelian grosir atau kebutuhan proyek, kirim daftar material Anda.</p>
+            <a class="btn compact" id="waQuote" target="_blank" rel="noopener">Minta Penawaran</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container stats" aria-label="Ringkasan toko">
+      <div><strong id="statProducts">0</strong><span>Produk aktif</span></div>
+      <div><strong id="statReady">0</strong><span>Stok tersedia</span></div>
+      <div><strong>Jati Agung</strong><span>Lampung Selatan</span></div>
+      <div><strong>WA</strong><span>Pesan cepat</span></div>
+    </section>
+
+    <section class="container section" id="produk">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Katalog Produk</p>
+          <h2>Material pilihan Teladan Jaya</h2>
+        </div>
+        <div class="catalog-tools">
+          <input id="searchInput" type="search" placeholder="Cari produk..." />
+          <select id="categoryFilter"><option value="all">Semua Kategori</option></select>
+        </div>
+      </div>
+      <div id="loading" class="loading">Memuat katalog produk...</div>
+      <div id="productGrid" class="product-grid"></div>
+    </section>
+
+    <section class="highlight" id="kayu">
+      <div class="container highlight-grid">
+        <div>
+          <p class="eyebrow">Material Kayu</p>
+          <h2>Kayu untuk konstruksi, plafon, rangka, dan kebutuhan bangunan.</h2>
+          <p>Katalog dapat memuat ukuran, jenis kayu, stok, harga satuan, dan keterangan kualitas. Admin cukup memperbarui data dari dashboard atau Spreadsheet.</p>
+        </div>
+        <div class="calc-card">
+          <h3>Kalkulator Estimasi Keramik</h3>
+          <label>Luas ruangan (m²)<input id="areaInput" type="number" min="0" placeholder="Contoh: 36" /></label>
+          <label>Luas per dus (m²)<input id="boxInput" type="number" min="0" step="0.01" placeholder="Contoh: 1.44" /></label>
+          <button class="btn primary full" id="calcBtn">Hitung Kebutuhan</button>
+          <p id="calcResult" class="calc-result">Masukkan luas untuk estimasi kebutuhan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section" id="layanan">
+      <div class="section-head"><div><p class="eyebrow">Layanan</p><h2>Dibangun untuk penjualan profesional</h2></div></div>
+      <div class="service-grid">
+        <article><h3>Order WhatsApp</h3><p>Format pesan otomatis berisi produk, jumlah, nama, dan alamat pelanggan.</p></article>
+        <article><h3>Stok Real-time</h3><p>Produk yang habis otomatis diberi status agar pelanggan mengetahui ketersediaan.</p></article>
+        <article><h3>Report Admin</h3><p>Admin dapat melihat omzet, pesanan baru, stok menipis, dan produk terlaris.</p></article>
+        <article><h3>Request Proyek</h3><p>Pelanggan proyek dapat meminta penawaran material dalam jumlah besar.</p></article>
+      </div>
+    </section>
+
+    <section class="container section contact" id="kontak">
+      <div>
+        <p class="eyebrow">Lokasi</p>
+        <h2>Teladan Jaya</h2>
+        <p>Jl. Raya Sumber Jaya, Sumber Jaya, Kec. Jati Agung, Kabupaten Lampung Selatan, Lampung 35365.</p>
+        <div class="contact-actions">
+          <a class="btn primary" id="waContact" target="_blank" rel="noopener">Hubungi WhatsApp</a>
+          <a class="btn secondary" href="https://maps.app.goo.gl/ErT1b9o8PG33Fagt9?g_st=com.google.maps.preview.copy" target="_blank" rel="noopener">Buka Google Maps</a>
+        </div>
+      </div>
+      <iframe title="Google Maps Teladan Jaya" src="https://www.google.com/maps?q=Jl.%20Raya%20Sumber%20Jaya%2C%20Sumber%20Jaya%2C%20Kec.%20Jati%20Agung%2C%20Kabupaten%20Lampung%20Selatan%2C%20Lampung%2035365&output=embed" loading="lazy"></iframe>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div><strong>Teladan Jaya</strong><p>Material bangunan & kayu.</p></div>
+      <div><span>Alamat</span><p>Jati Agung, Lampung Selatan</p></div>
+      <div><span>Platform</span><p>GitHub Pages + Google Spreadsheet + Apps Script</p></div>
+    </div>
+  </footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
